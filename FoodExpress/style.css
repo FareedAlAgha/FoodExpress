@@ -1,0 +1,61 @@
+body {
+
+    font-family: Arial, sans-serif;
+
+}
+
+.hero {
+
+    padding: 100px 20px;
+
+    background:
+        linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+        url("https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1600");
+
+    background-size: cover;
+
+    background-position: center;
+
+}
+
+.search-box {
+
+    max-width: 500px;
+
+    margin-top: 30px;
+
+}
+
+.card {
+
+    transition: .3s;
+
+    border: none;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.card:hover {
+
+    transform: translateY(-10px);
+
+}
+
+.card img {
+
+    height: 220px;
+
+    object-fit: cover;
+
+}
+
+.price {
+
+    color: #FF6B35;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+}
